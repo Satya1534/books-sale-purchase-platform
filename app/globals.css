@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #faf8f4;
+  }
+
+  ::selection {
+    background-color: #c0392b;
+    color: white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-ink-950 text-paper px-6 py-3 font-medium tracking-wide hover:bg-accent transition-colors duration-200 text-sm;
+  }
+
+  .btn-outline {
+    @apply border border-ink-900 text-ink-900 px-6 py-3 font-medium tracking-wide hover:bg-ink-900 hover:text-paper transition-colors duration-200 text-sm;
+  }
+
+  .section-label {
+    @apply text-xs font-medium tracking-[0.2em] uppercase text-ink-400;
+  }
+
+  .book-card {
+    @apply bg-white border border-ink-100 hover:border-ink-300 hover:shadow-md transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .writing-vertical {
+    writing-mode: vertical-rl;
+  }
+}
